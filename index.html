@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="img/booking.png">
+    <title>Yachts</title>
+    <!-- Swiper CSS (CDN) -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+    <!-- Swiper JS (CDN) -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <!--font-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+    <!--taiwind css-->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!--font awosome-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!--custom css-->
+    <link rel="stylesheet" href="./style.css">
+    
+</head>
+<body >
+
+    <header class="mx-5 sm:mx-10 lg:mx-14">
+        <!--header navigation-->
+        <nav class="flex justify-between my-5">
+            <div class="flex justify-between items-center gap-4 text-[#22a5b3]">
+                <div class="text-xl md:text-4xl"><i class="fa-solid fa-anchor"></i></div>
+                <div class="text-xl lg:text-2xl font-extrabold text-primary">SAILOR</div>
+            </div>
+
+            <div class="flex items-center">
+                <ul class="hidden lg:flex lg:gap-7 xl:gap-10">
+                    <li class="text-base font-bold text-[#22a5b3]"><a href="#">HOME</a></li>
+                    <li class="text-base text-[#4b5563]"><a href="#">YACHTS</a></li>
+                    <li class="text-base text-[#4b5563]"><a href="#">DESTINATIONS</a></li>
+                    <li class="text-base text-[#4b5563]"><a href="#">SERVICES</a></li>
+                    <li class="text-base text-[#4b5563]"><a href="#">ABOUT US</a></li>
+                </ul>
+            </div>
+            
+            <div class="flex items-center gap-3">
+                <button class="hidden md:flex items-center gap-2 px-4 py-2 xl:px-7 xl:py-3 text-base font-bold text-[#22a5b3] border-2 rounded-xl border-[#22a5b3]"><i class="fa-solid fa-anchor text-lg"></i>Book Now</button>
+                <button class="lg:hidden"><i class="fa-solid fa-bars text-3xl text-[#22a5b3]"></i></button>
+            </div>            
+        </nav>
+        <!--header imaige-->
+        <div>
+            <div class="relative bg-cover bg-no-repeat bg-center h-[600px] w-full bg-[url('./img/bannar.png')] flex items-center justify-center rounded-xl">
+                <h1 class=" text-[10vw] sm:text-6xl md:text-7xl lg:text-8xl xl:[153px] text-white"> Sail into Luxury</h1>
+            </div>
+        </div>
+        <!--header booking details-->
+        <div class="w-11/12 sm:w-9/12 mx-auto rounded-xl px-4 relative backdrop-blur-xl top-3 sm:-top-14 bg-[#ffffffcc] shadow-xl">
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 items-center">
+                <!--location-->
+                <div class="py-7 border-b-2 sm:border-b-0 border-gray-400">
+                    <div class=" sm:px-4 sm:border-r-2 border-gray-400">
+                    <div class="text-base font-bold">Location</div>
+                    <div>
+                        <i class="fa-solid fa-location-dot bg-transparent"></i>
+                        <select name="yacht" id="yacht-type" class="w-2/3 p-2 bg-transparent text-base text-gray-700">
+                            <option selected disabled>Select Location</option>
+                            <option value="">jamir khan</option>
+                            <option value="">jahir khan</option>
+                            <option value="">jahin khan</option>
+                            <option value="">jayan khan</option>
+                        </select>
+                    </div>
+                </div>
+                </div>
+                <!--check in-->
+                <div class="py-7 border-b-2 sm:border-b-0 border-gray-400">
+                    <div class=" sm:px-4 lg:border-r-2 border-gray-400">
+                    <div class="text-base font-bold">Check In</div>
+                    <div>
+                        <i class="fa-solid fa-calendar-days"></i>
+                        <input type="date" class="w-2/3 p-2 bg-transparent  text-gray-700">
+                    </div>
+                </div>
+                </div>
+                <!--check out-->
+                <div class="py-7 border-b-2 sm:border-b-0 border-gray-400">
+                    <div class=" sm:px-4 sm:border-r-2 lg:border-r-0 xl:border-r-2 border-gray-400">
+                    <div class="text-base font-bold">Check Out</div>
+                    <div>
+                        <i class="fa-solid fa-calendar-days"></i>
+                        <input type="date" class="w-2/3 p-2 bg-transparent  text-gray-700">
+                    </div>
+                </div>
+                </div>
+                <!--boat type-->
+                <div class="py-7 border-b-2 sm:border-b-0 border-gray-400">
+                    <div class=" sm:px-4 lg:border-r-2 border-gray-400">
+                    <div class="text-base font-bold">Boat Type</div>
+                    <div>
+                        <i class="fa-solid fa-location-dot bg-transparent"></i>
+                        <select name="yacht" id="yacht-type" class="w-2/3 p-2 bg-transparent  text-gray-700">
+                            <option selected disabled>Select Location</option>
+                            <option value="">jamir khan</option>
+                            <option value="">jahir khan</option>
+                            <option value="">jahin khan</option>
+                            <option value="">jayan khan</option>
+                        </select>
+                    </div>
+                </div>
+                </div>
+                <!--search-->
+                <div class="py-7 sm:col-span-2 xl:col-span-1 sm:border-b-0 border-gray-400 sm:px-4">
+                    <button class="py-4 w-full rounded-xl text-base font-medium text-white bg-[#22a5b3]">Search</button>
+                </div>
+            </div>
+        </div>
+
+    </header>
+
+    <main class="mx-5 md:mx-10 lg:mx-14" >
+        <!--section about-->
+        <section class="py-14">
+            <!--title-->
+            <h1 class="text-center text-2xl text-[#22a5b3]">about us</h1>
+            <h1 class="text-center text-3xl  font-extrabold mt-2 text-[#254769]">SAIL EXCELLENCE IS OUR PROMICE</h1>
+            <!--Sail excellence-->
+            <div class="mt-10 flex flex-col xl:flex-row gap-8">
+                <!--animation inside the yacht picture-->
+                <div class="w-full xl:w-7/12 md:grid md:grid-cols-8 gap-12">
+                    <div class="col-span-4 hidden md:block">
+                        <img class=" w-full h-[490px]" src="img/about1.png" alt="">
+                        <h1 class="text-lg md:text-xl font-bold flex items-center justify-end gap-2 mt-6 text-[#254769]"><span class="text-2xl md:text-3xl lg:text-4xl">10</span><img src="img/yachts-logo.svg" alt="">Years Of Experience</h1>
+                    </div>
+                    <!--rotate circle animate-->
+                    <div class=" col-span-4 2xl:col-span-3 w-full h-96  md:h-[526px] md:mt-10 relative rounded-t-3xl rounded-bl-3xl overflow-hidden">
+                        <div class="absolute inset-0"><img class="w-full h-full object-cover" src="img/about2.png" alt=""></div>
+                        <!--animation-->
+                        <div class="absolute w-28 h-28 -bottom-1 -right-1 p-3 rounded-tl-[50%] bg-white circleBtn">
+                            <div class="w-24 h-24 bg-transparent border-solid border-4 border-[#22a5b3] rounded-full">
+                                <svg class="w-full h-full p-2 animate-spin-slow"  viewBox="0 0 100 100">
+                                    <defs>
+                                        <path id="circle" d="M 10 50 a 34 , 34 0 1 ,1 80 , 0 a 34 ,34 0 1 , 1 -80 ,0 " stroke="black" fill="none"></path>
+                                    </defs>
+                                    <text class="text-base font-semibold ">
+                                        <textPath xlink:href="#circle" fill="#22a5b3">OUR STORY &nbsp; &nbsp; WATCH VIDEO </textPath>
+                                    </text>
+                                </svg>
+                            </div>
+                            <div onclick="my_modal_3.showModal()" class="absolute inset-10 animate-bounce text-[#22a5b3] flex justify-center items-center pl-2.5 pt-1.5">
+                                <i class="fa-solid fa-play"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+                <!--book yacht-->
+                <div class="w-full xl:w-[35%] flex items-center">
+                    <div>
+                        <h1 class="md:max-w-xl text-2xl md:text-3xl lg:text-4xl xl:text-5xl font-bold mt-8 text-[#254769]">Book Your Dream Yacht Today!</h1>
+                        <p class="md:max-w-xl text-base md:text-lg font-normal mt-3 text-[#254769]">Today, we are the leading brand for luxury performance motor yachts. We offer the most diverse product portfolio in the world. Each with its own personality, our yachts are engineered with the owner in mind and standing at the helm.</p>                
+                        
+                        <div class="flex items-end gap-3">
+                            <div class="flex -space-x-3 mt-6">
+                                <img class="w-12 h-12 rounded-full ring-4 ring-white" src="https://i.ibb.co/VQ4DwXj/Screenshot-2024-11-20-181425.jpg" alt="">
+                                <img class="w-12 h-12 rounded-full ring-4 ring-white" src="https://i.ibb.co/BgW7DdX/premium-photo-1678197937465-bdbc4ed95815.jpg" alt="">
+                                <img class="w-12 h-12 rounded-full ring-4 ring-white" src="https://i.ibb.co/WyQQRw8/istockphoto-947296986-612x612.jpg" alt="">
+                            </div>
+
+                            <div>
+                                <p class="text-xl md:text-2xl font-bold text-[#254769]">10k+</p>
+                                <p class="text-base font-medium text-[#254769]">Sailed Horizon</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!--Section yacht-->
+        <section class="py-14">
+            <!--title-->
+            <h1 class="text-center text-2xl text-[#22a5b3]">our popular</h1>
+            <h1 class="text-center text-3xl  font-extrabold mt-2 text-[#254769]">YACHT SERIES</h1>
+            <!--yacht seris-->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 2xl:grid-cols-5 gap-10 mt-8">
+                <!--yacht 1-->
+                <div class="p-3 rounded-2xl shadow-xl bg-white">
+                    <!--main picture-->
+                    <div class="w-full h-96 relative rounded-t-2xl rounded-bl-2xl overflow-hidden">
+                        <div class="absolute inset-0"><img src="img/yacht-md.jpg" alt=""></div>
+                    
+                        <div class="absolute w-28 h-28 -bottom-[6px] -right-[6px] bg-white rounded-3xl circleBtn p-4">
+                            <div class="absolute inset-3 bg-[#22a5b3] rounded-3xl">
+                                <div class="pt-5 text-center">
+                                    <p>per day</p>
+                                    <h4>$499</h4>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!--descriptions-->
+                    <h1 class="text-2xl font-bold text-[#254769] mt-2">Serenity Seeker</h1>
+                    <p class="text-sm font-medium text-[#254769] gap-2 mb-4"><i class="fa-solid fa-location-dot"></i> The Caribbean Islands</p>
+                    <div class="flex items-center gap-4">
+                        <p class="text-sm font-medium text-[#254769] gap-2"><i class="fa-solid fa-user-group"></i> 10 Guests</p>
+                        <p class="text-sm font-medium text-[#254769] gap-2"><i class="fa-solid fa-car"></i> 7 Beds</p>
+                    </div>
+                </div>
+                <!--yacht 2-->
+                <div class="p-3 rounded-2xl shadow-xl bg-white">
+                    <!--main picture-->
+                    <div class="w-full h-96 relative rounded-t-2xl rounded-bl-2xl overflow-hidden">
+                        <div class="absolute inset-0"><img src="img/yacht-sm.jpg" alt=""></div>
+                    
+                        <div class="absolute w-28 h-28 -bottom-[6px] -right-[6px] bg-white rounded-3xl circleBtn p-4">
+                            <div class="absolute inset-3 bg-[#22a5b3] rounded-3xl">
+                                <div class="pt-5 text-center">
+                                    <p>per day</p>
+                                    <h4>$299</h4>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!--descriptions-->
+                    <h1 class="text-2xl font-bold text-[#254769] mt-2">Ocean Whisperer</h1>
+                    <p class="text-sm font-medium text-[#254769] gap-2 mb-4"><i class="fa-solid fa-location-dot"></i> The Amalfi Coast, Italy</p>
+                    <div class="flex items-center gap-4">
+                        <p class="text-sm font-medium text-[#254769] gap-2"><i class="fa-solid fa-user-group"></i> 5 Guests</p>
+                        <p class="text-sm font-medium text-[#254769] gap-2"><i class="fa-solid fa-car"></i> 3 Beds</p>
+                    </div>
+                </div>
+                <!--yacht 3-->
+                <div class="p-3 rounded-2xl shadow-xl bg-white">
+                    <!--main picture-->
+                    <div class="w-full h-96 relative rounded-t-2xl rounded-bl-2xl overflow-hidden">
+                        <div class="absolute inset-0"><img src="img/yacht-xl.jpeg" alt=""></div>
+                    
+                        <div class="absolute w-28 h-28 -bottom-[6px] -right-[6px] bg-white rounded-3xl circleBtn p-4">
+                            <div class="absolute inset-3 bg-[#22a5b3] rounded-3xl">
+                                <div class="pt-5 text-center">
+                                    <p>per day</p>
+                                    <h4>$799</h4>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!--descriptions-->
+                    <h1 class="text-2xl font-bold text-[#254769] mt-2">Majestic Pearl</h1>
+                    <p class="text-sm font-medium text-[#254769] gap-2 mb-4"><i class="fa-solid fa-location-dot"></i> The French Riviera</p>
+                    <div class="flex items-center gap-4">
+                        <p class="text-sm font-medium text-[#254769] gap-2"><i class="fa-solid fa-user-group"></i> 14 Guests</p>
+                        <p class="text-sm font-medium text-[#254769] gap-2"><i class="fa-solid fa-car"></i> 10 Beds</p>
+                    </div>
+                </div>
+                <!--yacht 4-->
+                <div class="p-3 rounded-2xl shadow-xl bg-white">
+                    <!--main picture-->
+                    <div class="w-full h-96 relative rounded-t-2xl rounded-bl-2xl overflow-hidden">
+                        <div class="absolute inset-0"><img src="img/yacht-xl.jpg" alt=""></div>
+                    
+                        <div class="absolute w-28 h-28 -bottom-[6px] -right-[6px] bg-white rounded-3xl circleBtn p-4">
+                            <div class="absolute inset-3 bg-[#22a5b3] rounded-3xl">
+                                <div class="pt-5 text-center">
+                                    <p>per day</p>
+                                    <h4>$399</h4>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!--descriptions-->
+                    <h1 class="text-2xl font-bold text-[#254769] mt-2">Celestial Voyager</h1>
+                    <p class="text-sm font-medium text-[#254769] gap-2 mb-4"><i class="fa-solid fa-location-dot"></i> The Whitsunday Islands, Australia</p>
+                    <div class="flex items-center gap-4">
+                        <p class="text-sm font-medium text-[#254769] gap-2"><i class="fa-solid fa-user-group"></i> 8 Guests</p>
+                        <p class="text-sm font-medium text-[#254769] gap-2"><i class="fa-solid fa-car"></i> 6 Beds</p>
+                    </div>
+                </div>
+                <!--yacht 5-->
+                <div class="p-3 rounded-2xl shadow-xl bg-white">
+                    <!--main picture-->
+                    <div class="w-full h-96 relative rounded-t-2xl rounded-bl-2xl overflow-hidden">
+                        <div class="absolute inset-0"><img src="img/yacht-xs.jpg" alt=""></div>
+                    
+                        <div class="absolute w-28 h-28 -bottom-[6px] -right-[6px] bg-white rounded-3xl circleBtn p-4">
+                            <div class="absolute inset-3 bg-[#22a5b3] rounded-3xl">
+                                <div class="pt-5 text-center">
+                                    <p>per day</p>
+                                    <h4>$199</h4>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!--descriptions-->
+                    <h1 class="text-2xl font-bold text-[#254769] mt-2">Carpe Diem</h1>
+                    <p class="text-sm font-medium text-[#254769] gap-2 mb-4"><i class="fa-solid fa-location-dot"></i> The Greek Islands</p>
+                    <div class="flex items-center gap-4">
+                        <p class="text-sm font-medium text-[#254769] gap-2"><i class="fa-solid fa-user-group"></i> 3 Guests</p>
+                        <p class="text-sm font-medium text-[#254769] gap-2"><i class="fa-solid fa-car"></i> 2 Beds</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!--swiper js slide-->
+        <section class="py-12">
+            <!--title-->
+            <h1 class="text-center text-2xl text-[#22a5b3]">where to sail</h1>
+            <h1 class="text-center text-3xl  font-extrabold mt-2 text-[#254769]">POPULER DESTINATIONS</h1>
+            <!--slide-->
+            <div class="mt-8">
+                <div class="swiper">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide flex">
+                            <div class="w-8 h-full bg-white"></div>
+                            <img src="img/slider1.png" alt="">
+                            <div class="w-8 h-full bg-white"></div>
+                        </div>
+                        <div class="swiper-slide flex">
+                            <div class="w-8 h-full bg-white"></div>
+                            <img src="img/slider2.png" alt="">
+                            <div class="w-8 h-full bg-white"></div>
+                        </div>
+                        <div class="swiper-slide flex">
+                            <div class="w-8 h-full bg-white"></div>
+                            <img src="img/slider3.jpg" alt="">
+                            <div class="w-8 h-full bg-white"></div>
+                        </div>
+                        <div class="swiper-slide flex">
+                            <div class="w-8 h-full bg-white"></div>
+                            <img src="img/slider4.jpeg" alt="">
+                            <div class="w-8 h-full bg-white"></div>
+                        </div>
+                        <div class="swiper-slide flex">
+                            <div class="w-8 h-full bg-white"></div>
+                            <img src="img/slider5.jpg" alt="">
+                            <div class="w-8 h-full bg-white"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="swiper-pagination"></div>
+
+                    <div class="swiper-button-prev"></div>
+                    <div class="swiper-button-next"></div>
+                </div>
+            </div>
+        </section>
+        <!--why sail whit us-->
+        <section class="py-12">
+            <!--title-->
+            <h1 class="text-center text-2xl text-[#22a5b3]">sail with sailor</h1>
+            <h1 class="text-center text-3xl  font-extrabold mt-2 text-[#254769] mb-12">WHY SAIL WITH US</h1>
+            <!--details-->
+            <div class="flex flex-col xl:flex-row items-center gap-20 justify-center">
+                <!--about-->
+                <div class="w-full xl:w-1/3 2xl:w-1/4 space-y-10 grid grid-cols-1 lg:grid-cols-2 xl:grid-cols-1">
+                    <!--leatest-->
+                    <div class="flex gap-6 items-center">
+                        <img class="w-14" src="img/Vector1.png" alt="">
+                        <div>
+                            <h1 class="text-xl font-bold leading-6 text-[#254769]">Largest Choise of Yachts</h1>
+                            <p class="text-base font-normal leading-6 text-[#254769]">Featuring a diverse fleet from motor yachts to sailing yachts.</p>
+                        </div>
+                    </div>
+                    <!--luxery-->
+                    <div class="flex gap-6 items-center">
+                        <img class="w-14" src="img/ion_bed-outline.png" alt="">
+                        <div>
+                            <h1 class="text-xl font-bold leading-6 text-[#254769]">Luxury Cabin</h1>
+                            <p class="text-base font-normal leading-6 text-[#254769]">Luxury yacht cabins ensure a lavish and relaxing experience for our guests.</p>
+                        </div>
+                    </div>
+                    <!--pricing-->
+                    <div class="flex gap-6 items-center">
+                        <img class="w-14" src="img/solar_tag-price-outline.png" alt="">
+                        <div>
+                            <h1 class="text-xl font-bold leading-6 text-[#254769]">Good Pricing</h1>
+                            <p class="text-base font-normal leading-6 text-[#254769]">We determine a appealing price keeping a balance between value and quality.</p>
+                        </div>
+                    </div>
+                </div>
+                <!--picture-->
+                <div class="h-full xl:w-2/3 flex justify-end"><img class="xl:ml-10 w-11/12" src="img/p1 1.svg" alt=""></div>
+            </div>
+        </section>
+        <!--season offer-->
+        <section class="py-12">
+            <div class="relative bg-cover bg-no-repeat bg-center w-full bg-[url('./img/Rectangle1630.png')] rounded-xl">
+                <div class="flex items-center py-20">
+                    <div class="hidden lg:block lg:w-[50%] xl:w-[60%]"></div>
+
+                    <div class="lg:w-[50%] xl:w-[40%] mx-5">
+                        <h1 class="text-xl md:text-2xl text-white font-south_catalonia font-medium mb-2">Seasonal Offer</h1>
+                        <h1 class="text-3xl md:text-4xl 2xl:text-5xl text-white font-extrabold max-w-sm uppercase mb-10">15% OFF FOR BOOKING THIS SUMMER.</h1>
+                        <div class="flex items-center gap-6 xl:gap-12 mb-10">
+                            <div class="flex flex-col items-center">
+                                <div class="p-3 bg-white/30 backdrop-blur-md w-fit rounded-lg"><img src="img/user.png" alt=""></div>
+                                <h1 class="text-xl md:text-2xl font-bold text-white">40</h1>
+                                <h4 class="text-base font-medium text-white uppercase">guests</h4>
+                            </div>
+                            <div class="flex flex-col items-center">
+                                <div class="p-3 bg-white/30 backdrop-blur-md w-fit rounded-lg"><img src="img/bed_white.png" alt=""></div>
+                                <h1 class="text-xl md:text-2xl font-bold text-white">25</h1>
+                                <h4 class="text-base font-medium text-white uppercase">bed</h4>
+                            </div>
+                            <div class="flex flex-col items-center">
+                                <div class="p-3 bg-white/30 backdrop-blur-md w-fit rounded-lg"><img src="img/captain.png" alt=""></div>
+                                <h1 class="text-xl md:text-2xl font-bold text-white">5</h1>
+                                <h4 class="text-base font-medium text-white uppercase">crew</h4>
+                            </div>
+                        </div>
+                        <div class="flex flex-col md:flex-row gap-3 w-fit">
+                            <button class="py-5 px-9 bg-[#22a5b3] flex gap-2 items-start rounded-lg font-bold text-white"><img src="img/anchor.png" alt=""> Get In Touch </button>
+                            <button class="py-4 px-9 border-2 border-white  rounded-lg font-bold text-white">Learn More</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    
+    <script>
+        document.addEventListener("DOMContentLoaded", function() {
+            const swiper = new Swiper(".swiper", {
+                // Optional parameters
+                loop: true,
+                slidesPerView : 3,
+                // spaceBetween : 50,
+
+                // If we need pagination
+                pagination: {
+                    el: ".swiper-pagination",                                      
+                },
+
+                // Navigation arrows
+                navigation: {
+                    nextEl: ".swiper-button-next",
+                    prevEl: ".swiper-button-prev",
+                },
+                effect : 'coverflow',
+                coverflowEffect : {
+                    depth : 400,
+                    modifier : 1,
+                    slideShadows : true,
+                    rotate : 1,
+                    scale : 1,
+                },
+            });
+        })
+    </script>
+    
+</body>
+</html>
